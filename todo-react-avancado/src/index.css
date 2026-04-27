@@ -1,0 +1,66 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* 📱 MOBILE FIRST */
+.container {
+  padding: 16px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 22px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  background: #333;
+  color: white;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  background: white;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* 💻 TABLET / DESKTOP */
+@media (min-width: 768px) {
+  .container {
+    max-width: 500px;
+    margin: 40px auto;
+  }
+
+  form {
+    flex-direction: row;
+  }
+
+  input {
+    flex: 1;
+  }
+}
